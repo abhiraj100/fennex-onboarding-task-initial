@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "customer-onboarding-form-client-side-solution",
+    "id": "b0d4b4a8-056e-4b8f-95e5-eac7279f269d",
+    "version": "1.0.0.1",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "customer-onboarding-form description"
+      },
+      "longDescription": {
+        "default": "customer-onboarding-form description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "customer-onboarding-form Feature",
+        "description": "The feature that activates elements of the customer-onboarding-form solution.",
+        "id": "d30e65aa-8a3e-48c0-bc6f-aa8aec622d92",
+        "version": "1.0.0.1"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/customer-onboarding-form.sppkg"
+  }
+}
